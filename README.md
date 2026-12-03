@@ -1,7 +1,11 @@
-<!-- Header Banner Animasi -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:ec4899,100:06b6d4&height=180&section=header&text=Hi%20there,%20I'm%20Mas%20L%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20Building%20Cool%20Things&descAlignY=58&descSize=16" width="100%" />
-</div>
+<!-- Header dengan Logo PSHT (kiri) & Undira (kanan) -->
+<p align="center">
+  <img src="./assets/psht.jpg" height="68" alt="PSHT" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/header-title.svg" height="76" alt="Hi there, I'm Mas L" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/undira.jpg" height="68" alt="Universitas Dian Nusantara" />
+</p>
 
 <!-- Typing Animation -->
 <p align="center">
