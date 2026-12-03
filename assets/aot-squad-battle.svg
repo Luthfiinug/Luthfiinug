@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="Mikasa and Survey Corps Squad vs Titan with Commander Erwin">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="760" height="150" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Night Sky -->
+    <rect x="0" y="0" width="760" height="150" fill="url(#sky)" />
+
+    <!-- Moon -->
+    <circle cx="695" cy="28" r="14" fill="#fef08a" opacity="0.9" />
+    <circle cx="701" cy="24" r="12" fill="#0f172a" />
+
+    <!-- Twinkling Stars -->
+    <circle cx="60" cy="22" r="1.5" fill="#e2e8f0">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="170" cy="16" r="1.2" fill="#e2e8f0">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="300" cy="26" r="1.5" fill="#cbd5e1">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="440" cy="18" r="1.3" fill="#e2e8f0">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="28" r="1.5" fill="#cbd5e1">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Distant Wall Maria -->
+    <g fill="#162032">
+      <rect x="0" y="108" width="760" height="42" />
+      <rect x="20" y="102" width="16" height="6" />
+      <rect x="56" y="102" width="16" height="6" />
+      <rect x="190" y="102" width="16" height="6" />
+      <rect x="226" y="102" width="16" height="6" />
+      <rect x="370" y="102" width="16" height="6" />
+      <rect x="406" y="102" width="16" height="6" />
+      <rect x="610" y="102" width="16" height="6" />
+      <rect x="646" y="102" width="16" height="6" />
+    </g>
+
+    <!-- Background Rooftops -->
+    <g fill="#0f172a">
+      <polygon points="150,136 150,116 190,104 230,116 230,136" />
+      <polygon points="290,136 290,112 335,100 380,112 380,136" />
+      <polygon points="595,136 595,114 640,102 685,114 685,136" />
+      <rect x="0" y="132" width="760" height="18" fill="#0f172a" />
+    </g>
+    <rect x="187" y="120" width="6" height="6" fill="#fbbf24" opacity="0.65" />
+    <rect x="332" y="116" width="6" height="6" fill="#fbbf24" opacity="0.7" />
+    <rect x="637" y="118" width="6" height="6" fill="#fbbf24" opacity="0.65" />
+
+    <!-- Titan (Pixel Art) at x=475..545 -->
+    <g shape-rendering="crispEdges">
+      <animate
+        attributeName="opacity"
+        values="1; 1; 1; 0.25; 0; 0; 1"
+        keyTimes="0; 0.48; 0.54; 0.68; 0.78; 0.94; 1"
+        dur="8.5s"
+        repeatCount="indefinite"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0,0; 0,-2; 0,0; 0,32; 0,42; 0,0"
+        keyTimes="0; 0.25; 0.50; 0.72; 0.92; 1"
+        dur="8.5s"
+        repeatCount="indefinite"
+      />
+
+      <!-- Titan Hair -->
+      <rect x="484" y="34" width="46" height="12" fill="#292524" />
+      <rect x="480" y="40" width="6" height="14" fill="#292524" />
+      <rect x="528" y="40" width="6" height="14" fill="#292524" />
+
+      <!-- Titan Head / Face -->
+      <rect x="486" y="42" width="42" height="30" fill="#d6a58b" />
+      <!-- Glowing Red Eyes -->
+      <rect x="493" y="51" width="7" height="5" fill="#1c1917" />
+      <rect x="495" y="52" width="3" height="3" fill="#ef4444" />
+      <rect x="514" y="51" width="7" height="5" fill="#1c1917" />
+      <rect x="516" y="52" width="3" height="3" fill="#ef4444" />
+      <!-- Wide Toothed Grin -->
+      <rect x="493" y="61" width="28" height="8" fill="#450a0a" />
+      <rect x="495" y="62" width="4" height="3" fill="#fef2f2" />
+      <rect x="501" y="62" width="4" height="3" fill="#fef2f2" />
+      <rect x="507" y="62" width="4" height="3" fill="#fef2f2" />
+      <rect x="513" y="62" width="4" height="3" fill="#fef2f2" />
+      <rect x="497" y="65" width="4" height="3" fill="#fef2f2" />
+      <rect x="503" y="65" width="4" height="3" fill="#fef2f2" />
+      <rect x="509" y="65" width="4" height="3" fill="#fef2f2" />
+
+      <!-- Titan Neck & Muscular Torso -->
+      <rect x="494" y="72" width="26" height="6" fill="#c28e73" />
+      <rect x="476" y="78" width="62" height="54" fill="#d6a58b" />
+      <rect x="488" y="82" width="16" height="14" fill="#c28e73" />
+      <rect x="510" y="82" width="16" height="14" fill="#c28e73" />
+
+      <!-- Titan Raised Arm -->
+      <g>
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          values="-8 476 82; 8 476 82; -8 476 82"
+          dur="1.6s"
+          repeatCount="indefinite"
+        />
+        <rect x="456" y="68" width="20" height="14" fill="#d6a58b" />
+        <rect x="452" y="60" width="12" height="12" fill="#c28e73" />
+      </g>
+    </g>
+
+    <!-- Multi-Slash Effect when Squad strikes Titan -->
+    <g opacity="0">
+      <animate
+        attributeName="opacity"
+        values="0; 0; 1; 1; 0; 0"
+        keyTimes="0; 0.46; 0.49; 0.55; 0.61; 1"
+        dur="8.5s"
+        repeatCount="indefinite"
+      />
+      <line x1="470" y1="74" x2="544" y2="24" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+      <line x1="476" y1="80" x2="540" y2="30" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+      <line x1="474" y1="30" x2="538" y2="76" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+      <polygon points="508,42 516,28 518,44 532,42 518,50 522,64 510,52 496,56 506,46 496,34" fill="#fef08a" />
+    </g>
+
+    <!-- Titan Defeat Steam Puffs -->
+    <g fill="#e2e8f0" opacity="0">
+      <animate
+        attributeName="opacity"
+        values="0; 0; 0.85; 0.6; 0; 0"
+        keyTimes="0; 0.52; 0.58; 0.76; 0.88; 1"
+        dur="8.5s"
+        repeatCount="indefinite"
+      />
+      <circle cx="490" cy="68" r="10">
+        <animate attributeName="cy" values="72;24" dur="8.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="512" cy="58" r="14">
+        <animate attributeName="cy" values="66;16" dur="8.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="530" cy="70" r="9">
+        <animate attributeName="cy" values="74;28" dur="8.5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Commander Erwin Smith on Horseback (bottom-left, watching battle!) -->
+    <g shape-rendering="crispEdges" transform="translate(38, 74)">
+      <!-- Subtle Horse Breathing -->
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="38,74; 38,73; 38,74"
+        dur="1.8s"
+        repeatCount="indefinite"
+      />
+
+      <!-- Horse Tail (swishing in wind) -->
+      <rect x="4" y="34" width="6" height="12" fill="#cbd5e1">
+        <animate attributeName="x" values="4;2;4" dur="0.7s" repeatCount="indefinite" />
+      </rect>
+      <rect x="2" y="42" width="4" height="8" fill="#94a3b8">
+        <animate attributeName="x" values="2;0;2" dur="0.7s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Horse Body & Legs (white/cream steed facing right) -->
+      <rect x="10" y="32" width="38" height="16" fill="#f1f5f9" />
+      <rect x="12" y="48" width="5" height="14" fill="#e2e8f0" />
+      <rect x="20" y="48" width="5" height="14" fill="#cbd5e1" />
+      <rect x="36" y="48" width="5" height="14" fill="#cbd5e1" />
+      <rect x="43" y="48" width="5" height="14" fill="#e2e8f0" />
+      <!-- Horse Hooves -->
+      <rect x="12" y="60" width="5" height="3" fill="#475569" />
+      <rect x="43" y="60" width="5" height="3" fill="#475569" />
+      <!-- Horse Neck & Head -->
+      <rect x="42" y="18" width="10" height="18" fill="#f1f5f9" />
+      <rect x="48" y="16" width="14" height="9" fill="#f8fafc" />
+      <rect x="56" y="21" width="6" height="5" fill="#e2e8f0" />
+      <rect x="52" y="18" width="2" height="2" fill="#1e293b" />
+      <!-- Horse Mane & Saddle -->
+      <rect x="40" y="18" width="4" height="14" fill="#cbd5e1" />
+      <rect x="22" y="30" width="14" height="5" fill="#78350f" />
+
+      <!-- Commander Erwin's Survey Corps Green Cape (billowing in the wind!) -->
+      <g>
+        <rect x="12" y="16" width="14" height="14" fill="#15803d">
+          <animate attributeName="x" values="12;10;12" dur="0.55s" repeatCount="indefinite" />
+        </rect>
+        <rect x="4" y="18" width="12" height="10" fill="#16a34a">
+          <animate attributeName="y" values="18;16;19;18" dur="0.55s" repeatCount="indefinite" />
+        </rect>
+        <rect x="-4" y="20" width="10" height="7" fill="#166534">
+          <animate attributeName="y" values="20;22;18;20" dur="0.55s" repeatCount="indefinite" />
+        </rect>
+        <rect x="-10" y="22" width="7" height="4" fill="#15803d">
+          <animate attributeName="y" values="22;19;23;22" dur="0.55s" repeatCount="indefinite" />
+        </rect>
+      </g>
+
+      <!-- Erwin's Body & Raised Pointing Arm -->
+      <rect x="24" y="16" width="11" height="14" fill="#92400e" />
+      <rect x="27" y="17" width="4" height="6" fill="#f8fafc" />
+      <!-- Green Bolo Tie -->
+      <rect x="28" y="17" width="2" height="3" fill="#22c55e" />
+      <!-- Erwin Leg & Boot -->
+      <rect x="27" y="30" width="6" height="10" fill="#f8fafc" />
+      <rect x="26" y="38" width="7" height="5" fill="#451a03" />
+      <!-- Raised Arm pointing toward battle -->
+      <rect x="35" y="14" width="11" height="4" fill="#92400e" />
+      <rect x="46" y="13" width="4" height="4" fill="#fde6d8" />
+
+      <!-- Erwin's Head & Blonde Hair -->
+      <rect x="24" y="4" width="12" height="11" fill="#fde6d8" />
+      <!-- Blonde Hair -->
+      <rect x="23" y="1" width="13" height="5" fill="#facc15" />
+      <rect x="22" y="4" width="3" height="6" fill="#eab308" />
+      <!-- Bushy Eyebrow & Determined Eye -->
+      <rect x="31" y="7" width="4" height="2" fill="#ca8a04" />
+      <rect x="32" y="9" width="2" height="2" fill="#1e293b" />
+    </g>
+
+    <!-- 5-Person Survey Corps Squad (Mikasa + 4 Friends) Flying in Formation! -->
+    <g shape-rendering="crispEdges">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="-140,24; 140,14; 370,22; 460,8; 560,18; 880,10"
+        keyTimes="0; 0.22; 0.42; 0.52; 0.68; 1"
+        dur="8.5s"
+        repeatCount="indefinite"
+      />
+
+      <!-- 1. MIKASA ACKERMAN (Lead Front, Red Scarf) -->
+      <g transform="translate(55, 22)">
+        <line x1="28" y1="20" x2="95" y2="-35" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3,2" opacity="0.85" />
+        <circle cx="2" cy="24" r="3.5" fill="#e0f2fe" opacity="0.75">
+          <animate attributeName="cx" values="4;-14" dur="0.4s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.75;0" dur="0.4s" repeatCount="indefinite" />
+        </circle>
+        <!-- Red Scarf Tail -->
+        <rect x="-2" y="16" width="14" height="4" fill="#dc2626">
+          <animate attributeName="y" values="16;14;17;16" dur="0.45s" repeatCount="indefinite" />
+        </rect>
+        <rect x="-12" y="18" width="11" height="3" fill="#ef4444">
+          <animate attributeName="y" values="18;20;16;18" dur="0.45s" repeatCount="indefinite" />
+        </rect>
+        <g transform="rotate(10 20 20)">
+          <rect x="14" y="2" width="15" height="13" fill="#090d16" />
+          <rect x="16" y="5" width="12" height="10" fill="#fde6d8" />
+          <rect x="20" y="9" width="2" height="2" fill="#1e293b" />
+          <rect x="25" y="9" width="2" height="2" fill="#1e293b" />
+          <rect x="16" y="4" width="13" height="3" fill="#090d16" />
+          <rect x="14" y="15" width="14" height="4" fill="#dc2626" />
+          <rect x="14" y="19" width="12" height="8" fill="#92400e" />
+          <rect x="18" y="19" width="4" height="6" fill="#f8fafc" />
+          <rect x="10" y="23" width="6" height="5" fill="#64748b" />
+          <rect x="23" y="20" width="13" height="2" fill="#e2e8f0" />
+          <rect x="13" y="27" width="5" height="6" fill="#e2e8f0" />
+          <rect x="20" y="27" width="5" height="5" fill="#e2e8f0" />
+        </g>
+      </g>
+
+      <!-- 2. LEVI ACKERMAN (Top Wingman, White Cravat & Green Cape) -->
+      <g transform="translate(18, 2)">
+        <line x1="24" y1="16" x2="80" y2="-30" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.75" />
+        <circle cx="0" cy="20" r="3" fill="#38bdf8" opacity="0.65">
+          <animate attributeName="cx" values="2;-14" dur="0.45s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.7;0" dur="0.45s" repeatCount="indefinite" />
+        </circle>
+        <!-- Green Cape Tail -->
+        <rect x="-4" y="14" width="12" height="4" fill="#15803d">
+          <animate attributeName="y" values="14;12;15;14" dur="0.45s" repeatCount="indefinite" />
+        </rect>
+        <g transform="rotate(12 18 18)">
+          <rect x="12" y="2" width="14" height="11" fill="#0f172a" />
+          <rect x="14" y="5" width="11" height="9" fill="#fde6d8" />
+          <rect x="18" y="8" width="2" height="2" fill="#1e293b" />
+          <rect x="22" y="8" width="2" height="2" fill="#1e293b" />
+          <rect x="13" y="2" width="13" height="4" fill="#0f172a" />
+          <!-- White Cravat -->
+          <rect x="16" y="14" width="8" height="3" fill="#ffffff" />
+          <rect x="13" y="17" width="11" height="7" fill="#166534" />
+          <rect x="9" y="21" width="6" height="4" fill="#64748b" />
+          <rect x="21" y="18" width="12" height="2" fill="#e2e8f0" />
+          <rect x="12" y="24" width="4" height="5" fill="#e2e8f0" />
+          <rect x="18" y="24" width="4" height="5" fill="#e2e8f0" />
+        </g>
+      </g>
+
+      <!-- 3. EREN YEAGER (Bottom Wingman, Brown Hair) -->
+      <g transform="translate(20, 44)">
+        <line x1="24" y1="16" x2="82" y2="-30" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.75" />
+        <circle cx="0" cy="20" r="3" fill="#e0f2fe" opacity="0.65">
+          <animate attributeName="cx" values="2;-14" dur="0.42s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.7;0" dur="0.42s" repeatCount="indefinite" />
+        </circle>
+        <g transform="rotate(10 18 18)">
+          <rect x="12" y="2" width="14" height="11" fill="#451a03" />
+          <rect x="14" y="5" width="11" height="9" fill="#fde6d8" />
+          <rect x="18" y="8" width="2" height="2" fill="#0d9488" />
+          <rect x="22" y="8" width="2" height="2" fill="#0d9488" />
+          <rect x="13" y="2" width="13" height="4" fill="#451a03" />
+          <rect x="13" y="15" width="11" height="8" fill="#92400e" />
+          <rect x="16" y="15" width="4" height="6" fill="#f8fafc" />
+          <rect x="9" y="20" width="6" height="4" fill="#64748b" />
+          <rect x="21" y="17" width="12" height="2" fill="#e2e8f0" />
+          <rect x="12" y="23" width="4" height="5" fill="#e2e8f0" />
+          <rect x="18" y="23" width="4" height="5" fill="#e2e8f0" />
+        </g>
+      </g>
+
+      <!-- 4. ARMIN ARLERT (Upper Rear, Blonde Hair) -->
+      <g transform="translate(-14, 14)">
+        <circle cx="-2" cy="18" r="2.5" fill="#38bdf8" opacity="0.6">
+          <animate attributeName="cx" values="0;-12" dur="0.5s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.65;0" dur="0.5s" repeatCount="indefinite" />
+        </circle>
+        <g transform="rotate(10 16 16)">
+          <rect x="11" y="2" width="13" height="11" fill="#facc15" />
+          <rect x="13" y="5" width="10" height="8" fill="#fde6d8" />
+          <rect x="17" y="8" width="2" height="2" fill="#2563eb" />
+          <rect x="21" y="8" width="2" height="2" fill="#2563eb" />
+          <rect x="12" y="2" width="12" height="4" fill="#facc15" />
+          <rect x="12" y="14" width="10" height="7" fill="#92400e" />
+          <rect x="15" y="14" width="3" height="5" fill="#f8fafc" />
+          <rect x="8" y="18" width="5" height="4" fill="#64748b" />
+          <rect x="20" y="16" width="10" height="2" fill="#e2e8f0" />
+          <rect x="11" y="21" width="4" height="5" fill="#e2e8f0" />
+          <rect x="16" y="21" width="4" height="4" fill="#e2e8f0" />
+        </g>
+      </g>
+
+      <!-- 5. SASHA BRAUS (Lower Rear, Reddish-Brown Ponytail) -->
+      <g transform="translate(-14, 38)">
+        <circle cx="-2" cy="18" r="2.5" fill="#e0f2fe" opacity="0.6">
+          <animate attributeName="cx" values="0;-12" dur="0.48s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.65;0" dur="0.48s" repeatCount="indefinite" />
+        </circle>
+        <g transform="rotate(10 16 16)">
+          <!-- Ponytail -->
+          <rect x="5" y="5" width="7" height="5" fill="#7c2d12" />
+          <rect x="11" y="2" width="13" height="10" fill="#7c2d12" />
+          <rect x="13" y="5" width="10" height="8" fill="#fde6d8" />
+          <rect x="17" y="8" width="2" height="2" fill="#1e293b" />
+          <rect x="21" y="8" width="2" height="2" fill="#1e293b" />
+          <rect x="12" y="2" width="12" height="3" fill="#7c2d12" />
+          <rect x="12" y="14" width="10" height="7" fill="#92400e" />
+          <rect x="15" y="14" width="3" height="5" fill="#f8fafc" />
+          <rect x="8" y="18" width="5" height="4" fill="#64748b" />
+          <rect x="20" y="16" width="10" height="2" fill="#e2e8f0" />
+          <rect x="11" y="21" width="4" height="5" fill="#e2e8f0" />
+          <rect x="16" y="21" width="4" height="4" fill="#e2e8f0" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -68,5 +68,5 @@ Passionate about building reliable, scalable web applications and automation too
 ---
 
 <p align="center">
-  <img src="./assets/aot-mikasa-battle.svg" width="100%" alt="Mikasa Ackerman vs Titan ODM Battle" />
+  <img src="./assets/aot-squad-battle.svg" width="100%" alt="Mikasa and Survey Corps Squad vs Titan with Commander Erwin" />
 </p>
