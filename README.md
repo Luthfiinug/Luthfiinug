@@ -68,5 +68,5 @@ Passionate about building reliable, scalable web applications and automation too
 ---
 
 <p align="center">
-  <img src="./assets/aot-mikasa.svg" width="100%" alt="Mikasa Ackerman ODM Flight" />
+  <img src="./assets/aot-mikasa-battle.svg" width="100%" alt="Mikasa Ackerman vs Titan ODM Battle" />
 </p>
