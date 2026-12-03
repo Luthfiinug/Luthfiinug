@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="84" viewBox="0 0 440 84" role="img" aria-label="Hi there, I'm Mas L">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="84" viewBox="0 0 540 84" role="img" aria-label="Hi, I'm Luthfi Hadi Nugraha">
   <defs>
     <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366f1">
@@ -12,10 +12,10 @@
       </stop>
     </linearGradient>
   </defs>
-  <text x="220" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#grad)">
-    Hi there, I'm Mas L 👋
+  <text x="270" y="40" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="url(#grad)">
+    Hi, I'm Luthfi Hadi Nugraha 👋
   </text>
-  <text x="220" y="68" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#94a3b8" letter-spacing="1.2">
-    FULL-STACK DEVELOPER
+  <text x="270" y="66" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#94a3b8" letter-spacing="1.2">
+    @UPINIHNGABBB • FULL-STACK SOFTWARE ENGINEER
   </text>
 </svg>
