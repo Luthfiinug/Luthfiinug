@@ -6,7 +6,7 @@
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Vue.js+%E2%80%A2+TypeScript+%E2%80%A2+.NET+%E2%80%A2+Java;1%2C100%2B+Contributions+and+Counting!+%F0%9F%94%A5" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Full-Stack+Web+Developer;Vue.js+%E2%80%A2+TypeScript+%E2%80%A2+.NET+%E2%80%A2+Java+%E2%80%A2+Python;Building+Web+%26+Automation+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,ts,js,dotnet,cs,java,spring,tailwind,docker,mysql,git,linux,vscode&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=vue,react,ts,js,dotnet,cs,java,spring,php,py,bootstrap,tailwind,docker,mysql,git,androidstudio,vscode&perline=9" alt="Tech Stack" />
 </p>
 
 ---
