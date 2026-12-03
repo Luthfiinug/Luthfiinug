@@ -2,7 +2,7 @@
 <p align="center">
   <img src="./assets/psht.jpg" height="68" alt="PSHT" />
   &nbsp;&nbsp;
-  <img src="./assets/header-title.svg" height="76" alt="Hi, I'm Luthfi Hadi Nugraha (@Upinihngabbb)" />
+  <img src="./assets/header-luthfi.svg" height="76" alt="Hi, I'm Luthfi Hadi Nugraha (@Upinihngabbb)" />
   &nbsp;&nbsp;
   <img src="./assets/undira.jpg" height="68" alt="Universitas Dian Nusantara" />
 </p>
@@ -10,7 +10,7 @@
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Full-Stack+Software+Engineer;Vue.js+%E2%80%A2+TypeScript+%E2%80%A2+.NET+%E2%80%A2+Java+%E2%80%A2+Python;Building+Web+%26+Automation+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=580&lines=Full-Stack+Software+Engineer;Vue.js+%E2%80%A2+TypeScript+%E2%80%A2+.NET+%E2%80%A2+Java+%E2%80%A2+Python;Building+Web+%26+Automation+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
