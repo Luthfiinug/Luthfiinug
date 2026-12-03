@@ -64,3 +64,9 @@ Passionate about building reliable, scalable web applications and automation too
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Upinihngabbb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
+---
+
+<p align="center">
+  <img src="./assets/aot-mikasa.svg" width="100%" alt="Mikasa Ackerman ODM Flight" />
+</p>
