@@ -2,7 +2,7 @@
 <p align="center">
   <img src="./assets/psht.jpg" height="68" alt="PSHT" />
   &nbsp;&nbsp;
-  <img src="./assets/header-luthfi.svg" height="76" alt="Hi, I'm Luthfi Hadi Nugraha (@Upinihngabbb)" />
+  <img src="./assets/header-luthfi-v2.svg" height="76" alt="Hi, I'm Luthfi Hadi Nugraha (@Luthfiinug)" />
   &nbsp;&nbsp;
   <img src="./assets/undira.jpg" height="68" alt="Universitas Dian Nusantara" />
 </p>
@@ -19,7 +19,7 @@
   <a href="https://instagram.com/luthfinug" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@luthfinug-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Upinihngabbb&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Luthfiinug&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -57,12 +57,12 @@ Passionate about building reliable, scalable web applications and automation too
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Upinihngabbb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Upinihngabbb&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Luthfiinug&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luthfiinug&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Upinihngabbb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Luthfiinug&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
