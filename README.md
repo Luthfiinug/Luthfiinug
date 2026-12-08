@@ -47,9 +47,6 @@ Passionate about building reliable, scalable web applications and automation too
   <a href="https://www.linkedin.com/in/luthfi-hadi-649a74321/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Luthfi%20Hadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:luthfihadi.n35@gmail.com">
-    <img src="https://img.shields.io/badge/Email-luthfihadi.n35%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 ---
