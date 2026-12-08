@@ -1,7 +1,5 @@
-<!-- Header dengan Logo PSHT (kiri) & Undira (kanan) -->
+<!-- Header dengan Logo Undira -->
 <p align="center">
-  <img src="./assets/psht.jpg" height="68" alt="PSHT" />
-  &nbsp;&nbsp;
   <img src="./assets/header-luthfi-v2.svg" height="76" alt="Hi, I'm Luthfi Hadi Nugraha (@Luthfiinug)" />
   &nbsp;&nbsp;
   <img src="./assets/undira.jpg" height="68" alt="Universitas Dian Nusantara" />
